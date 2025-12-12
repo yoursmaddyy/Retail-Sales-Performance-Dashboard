@@ -1,37 +1,75 @@
-Retail Sales Performance Dashboard
-Project Overview
-This project delivers a comprehensive data analytics pipeline for a UK-based online retailer. It transforms 500,000+ raw transaction logs into actionable business intelligence, focusing on revenue optimization, customer segmentation, and operational efficiency.
+# 📊 Global Retail Intelligence Dashboard
 
-The solution integrates Python for robust data preprocessing and Tableau for interactive visualization, providing stakeholders with a "Command Center" view of global performance.
+![Python](https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-Desktop-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-Key Business Insights
-Market Strategy: Validated the UK as the primary revenue driver (80%), while identifying Germany and France as high-potential targets for expansion.
+> **A strategic data pipeline and visualization suite analyzing 500,000+ transaction logs to optimize revenue, inventory, and global expansion strategies.**
 
-Seasonal Forecasting: Detected a consistent Q4 revenue spike (November peak), signaling the need for Q3 inventory ramp-up.
+---
 
-Operational Optimization: Pinpointed 12:00 PM as the peak transaction hour, advising resource allocation adjustments for server capacity and support staff.
+## 🚀 Project Overview
 
-Product Portfolio: Revealed that low-cost volume drivers (e.g., "Party Bunting") outperform luxury items, guiding inventory purchasing decisions.
+This project transforms raw, noisy transactional data from a UK-based online retailer into actionable business intelligence. By integrating a **Python ETL pipeline** with a **Tableau Command Center**, the solution provides stakeholders with real-time visibility into market performance and operational bottlenecks.
 
-Repository Contents
-St20345138_DAS7000_PORT1.ipynb: ETL & Analysis Pipeline. Python notebook handling data cleaning (IQR outlier removal), feature engineering, and statistical analysis.
+**Key Objectives:**
+* Cleanse and standardize raw log data (handling missing IDs, cancellations, and outliers).
+* Identify high-value customer segments and geographic expansion targets.
+* Optimize operational resource allocation based on peak trading times.
 
-St20345138_DAS7000_PORT1.twbx: Interactive Dashboard. Tableau workbook featuring a geospatial "Command Center" layout with dynamic global filtering.
+---
 
-St20345138_DAS7000_PORT1.pdf: Strategic Report. Executive summary detailing methodology, design rationale, and strategic recommendations.
+## 📈 Dashboard Preview
 
-St20345138_DAS7000_PORT1.pptx: Executive Presentation. Slide deck exporting key visualizations and narrative story points.
+*(Add a screenshot of your Tableau Dashboard here. Rename it 'dashboard.png' and upload it to your repo)*
+![Dashboard Screenshot](dashboard.png)
 
-Tech Stack
-Data Processing: Python (Pandas, NumPy).
+---
 
-Visualization: Tableau Desktop 2024.1, Seaborn, Plotly.
+## 💡 Key Business Insights
 
-Data Source: UCI Machine Learning Repository - Online Retail.
+Based on the analysis of the FY2010-2011 dataset:
 
-Usage
-Data Access: Download the dataset from the UCI link above.
+* **🌍 Market Strategy:** The **United Kingdom** drives 80% of total revenue. However, data identifies **Germany** and **France** as the highest-ROI targets for localized marketing and expansion.
+* **📅 Seasonality:** Revenue exhibits a sharp, predictable spike in **November**, signaling a critical need for Q3 inventory ramp-up to meet pre-holiday demand.
+* **⏰ Operational Efficiency:** Transaction volume peaks consistently at **12:00 PM**. Support staff and server capacity must be scaled during this window to prevent bottlenecks.
+* **📦 Product Portfolio:** Low-cost volume drivers (e.g., *Party Bunting*, *Cake Cases*) significantly outperform high-ticket luxury items, dictating a volume-based inventory strategy.
 
-Reproduction: Run the Jupyter Notebook to clean the data and generate the .csv output.
+---
 
-Visualization: Open the .twbx file to interact with the pre-built dashboard (cleaned data is embedded).
+## 📂 Repository Structure
+
+| File | Description |
+| :--- | :--- |
+| `eda.ipynb` | **ETL & Analysis.** Python notebook handling data cleaning (IQR outlier removal), feature engineering, and statistical analysis. |
+| `\tableau dashboard\dashboard tableau.twbx` | **Interactive Dashboard.** Tableau workbook featuring a geospatial "Command Center" layout with dynamic global filtering. |
+| `\presentation slides\dashboard slides.pptx` | **Presentation Deck.** High-level slide deck exporting key visualizations and narrative story points. |
+
+---
+
+## 🛠️ Tech Stack
+
+* **Data Processing:** Python (Pandas, NumPy)
+* **Visualization:** Tableau Desktop 2024.1, Seaborn, Plotly
+* **Data Source:** [UCI Machine Learning Repository - Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail)
+
+---
+
+## ⚙️ Usage
+
+1.  **Clone the Repo:**
+    ```bash
+    git clone https://github.com/yoursmaddyy/Retail-Sales-Performance-Dashboard.git
+    ```
+2.  **Acquire Data:**
+    Download `Online Retail.xlsx` from the [UCI Repository](https://archive.ics.uci.edu/dataset/352/online+retail) (Data not hosted here due to size constraints).
+3.  **Run Pipeline:**
+    Execute `retail_data_pipeline.ipynb` to process raw logs and generate the clean dataset.
+4.  **Explore Dashboard:**
+    Open `sales_dashboard.twbx` to interact with the visualizations.
+
+---
+
+## 📜 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
