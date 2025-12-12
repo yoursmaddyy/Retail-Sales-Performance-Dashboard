@@ -64,9 +64,9 @@ Based on the analysis of the FY2010-2011 dataset:
 2.  **Acquire Data:**
     Download `Online Retail.xlsx` from the [UCI Repository](https://archive.ics.uci.edu/dataset/352/online+retail) (Data not hosted here due to size constraints).
 3.  **Run Pipeline:**
-    Execute `retail_data_pipeline.ipynb` to process raw logs and generate the clean dataset.
+    Execute `eda.ipynb` to process raw logs and generate the clean dataset.
 4.  **Explore Dashboard:**
-    Open `sales_dashboard.twbx` to interact with the visualizations.
+    Open `dashboard.twbx` to interact with the visualizations.
 
 ---
 
